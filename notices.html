@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="https://nctb.gov.bd/site-assets/images/logo.png" />
+    <title>
+      নোটিশ বোর্ড | জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)
+    </title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="top">
+      <div class="wrap">
+        <span>গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
+        <span
+          ><button data-size="-1" aria-label="ফন্ট ছোট করুন">অ−</button
+          ><button data-size="1" aria-label="ফন্ট বড় করুন">অ+</button
+          ><button id="lang">English</button
+          ><button id="theme">রং বদল</button></span
+        >
+      </div>
+    </div>
+    <header class="head">
+      <div class="wrap">
+        <a class="brand" href="index.html"
+          ><img
+            src="https://nctb.gov.bd/site-assets/images/logo.png"
+            alt=""
+            onerror="this.remove()"
+          />জাতীয় শিক্ষাক্রম ও<br />পাঠ্যপুস্তক বোর্ড</a
+        >
+        <button id="menu" aria-expanded="false">মেনু</button>
+        <nav>
+          <a href="index.html"><i data-lucide="house"></i>হোম</a
+          ><a href="books.html"><i data-lucide="book-open"></i>পাঠ্যপুস্তক</a
+          ><a href="curriculum.html"
+            ><i data-lucide="graduation-cap"></i>শিক্ষাক্রম</a
+          ><a href="notices.html" aria-current="page"
+            ><i data-lucide="bell"></i>নোটিশ</a
+          ><a href="about.html"><i data-lucide="landmark"></i>এনসিটিবি</a
+          ><a href="contact.html"><i data-lucide="phone"></i>যোগাযোগ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="wrap"><h1>নোটিশ বোর্ড</h1></div>
+      </div>
+      <div class="wrap">
+        <section>
+          <h2>খুঁজুন ও বাছাই করুন</h2>
+          <div class="search">
+            <input
+              id="nq"
+              type="search"
+              placeholder="নোটিশের শিরোনাম লিখুন"
+              aria-label="নোটিশ খুঁজুন"
+            />
+          </div>
+          <div class="tabs" id="tabs"></div>
+          <div id="list"></div>
+        </section>
+        <section>
+          <h2>নোটিশ ও আবেদন</h2>
+          <div class="grid" data-group="1"></div>
+        </section>
+      </div>
+    </main>
+    <footer id="contact">
+      <div class="scene">
+        <img class="trees" src="trees.webp" alt="" /><img
+          class="minar"
+          src="minar.webp"
+          alt="শহিদ মিনার"
+        />
+      </div>
+      <div class="wrap cols">
+        <div>
+          <h3>দ্রুত লিংক</h3>
+          <a href="books.html">পাঠ্যপুস্তক</a><a href="notices.html">নোটিশ</a
+          ><a href="about.html">এনসিটিবি সম্পর্কে</a>
+        </div>
+        <div>
+          <h3>জরুরি নম্বর:</h3>
+          <a href="tel:333">সরকারি তথ্য ৩৩৩</a
+          ><a href="tel:999">জরুরি সেবা ৯৯৯</a
+          ><a href="tel:102">ফায়ার সার্ভিস ১০২</a
+          ><a class="more" href="emergency.html">সব জরুরি নম্বর দেখুন</a>
+        </div>
+        <div>
+          <h3>পরিকল্পনা এবং বাস্তবায়ন</h3>
+          <p>মন্ত্রিপরিষদ বিভাগ, এটুআই ও আইসিটি বিভাগ</p>
+          <a href="https://mail.nctb.gov.bd">ওয়েব মেইল</a>
+        </div>
+      </div>
+      <div class="wrap tech">
+        <strong>কারিগরি সহায়তা</strong
+        ><img
+          src="https://nctb.gov.bd/site-assets/images/technical-support.svg"
+          alt="কারিগরি সহায়তা"
+        />
+      </div>
+      <div class="wrap copy">
+        <span
+          >© ২০২৬ <span>জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)</span>।
+          <span>সর্বস্বত্ব সংরক্ষিত</span></span
+        ><a class="up" href="#" aria-label="ওপরে যান" title="ওপরে যান"
+          ><i data-lucide="arrow-up"></i
+        ></a>
+      </div>
+    </footer>
+
+    <button id="fab" aria-expanded="false" aria-controls="chat">
+      <i data-lucide="message-circle"></i><span>মিনাকে জিজ্ঞেস করুন</span>
+    </button>
+    <div id="chat" role="dialog" aria-label="মিনা সহায়ক" hidden>
+      <div class="chead">
+        <span class="ava"><i data-lucide="bot"></i></span>
+        <div class="who">
+          <strong>মিনা</strong><small>স্বয়ংক্রিয় সহায়ক</small>
+        </div>
+        <button id="clear" aria-label="মুছুন">
+          <i data-lucide="trash-2"></i></button
+        ><button id="close" aria-label="বন্ধ"><i data-lucide="x"></i></button>
+      </div>
+      <div id="log" aria-live="polite"></div>
+      <div id="chips"></div>
+      <form id="ask">
+        <input
+          id="msg"
+          autocomplete="off"
+          aria-label="মিনাকে প্রশ্ন"
+          placeholder="আপনার প্রশ্ন লিখুন"
+        /><button aria-label="পাঠান"><i data-lucide="send"></i></button>
+      </form>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
