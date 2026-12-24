@@ -1,3 +1,43 @@
+const LOC = [
+  ["6922e09d", "history"],
+  ["6922dffd", "vision"],
+  ["6922dfd2", "functions"],
+  ["6922dd6c", "citizen-charter"],
+  ["officers", "officers"],
+  ["organograms", "organogram"],
+  ["laws", "laws"],
+  ["annual-reports", "annual-reports"],
+  ["tenders", "tenders"],
+  ["jobs", "jobs"],
+  ["go-ultimates/6ae98b", "notice-passport"],
+  ["go-ultimates", "office-orders"],
+  ["6b050677", "notice-leave"],
+  ["6abf70ae", "notice-hsc"],
+  ["695b97ff", "books-2026"],
+  ["6922df2c", "books-2025"],
+  ["6922de68", "books-2024"],
+  ["6922dd35", "books-2023"],
+  ["6922dce3", "books-2022"],
+  ["6922dbc9", "books-2021"],
+  ["69afb72b", "teacher-guide"],
+  ["6922dff5", "syllabus"],
+  ["69f6fbff", "ebtedayi-assessment"],
+  ["6988638a", "primary-assessment"],
+  ["6922dd0b", "curriculum-primary"],
+  ["6922db5b", "curriculum-secondary"],
+  ["6922dbc6", "curriculum-higher"],
+  ["6922dba5933eb65569e0b870", "helpdesk"],
+  ["internal-eservices", "eservices"],
+  ["notices?archived", "notices"],
+  ["notices", "notices"],
+];
+function loc(u) {
+  const k = u.split("nctb.gov.bd/pages/")[1];
+  const h = k && LOC.find((x) => k.includes(x[0]));
+  return h
+    ? (location.pathname.includes("/pages/") ? "" : "pages/") + h[1] + ".html"
+    : u;
+}
 const M = {
   "স্বয়ংক্রিয় সহায়ক": "Automated assistant",
   মিনা: "Mina",
@@ -219,7 +259,7 @@ const groups = {
   ],
 };
 const all = Object.values(groups).flat();
-const a = ([t, u], c = "link") => `<a class="${c}" href="${u}">${t}</a>`;
+const a = ([t, u], c = "link") => `<a class="${c}" href="${loc(u)}">${t}</a>`;
 const find = (v) => {
   const w = v
     .toLowerCase()
@@ -336,7 +376,7 @@ function show(t) {
     .slice(0, $("#nq") ? 99 : 2)
     .map(
       ([d, , h, u]) =>
-        `<a class="notice" href="${u}"><time>${d}</time><span>${h}</span></a>`,
+        `<a class="notice" href="${loc(u)}"><time>${d}</time><span>${h}</span></a>`,
     )
     .join("");
 }
@@ -610,3 +650,94 @@ const chatIcons = () => {
 };
 new MutationObserver(chatIcons).observe($("#log"), { childList: true });
 chatIcons();
+
+// স্লাইডার
+const sl = $(".slider");
+if (sl) {
+  const tr = sl.querySelector(".track"),
+    sb = sl.querySelector(".pause");
+  let i = 0,
+    stop = matchMedia("(prefers-reduced-motion:reduce)").matches,
+    hold = false;
+  const go = (n) => {
+    i = (n + 2) % 2;
+    tr.style.transform = `translateX(-${i * 100}%)`;
+    [...tr.children].forEach((s, k) => (s.tabIndex = k == i ? 0 : -1));
+  };
+  sl.querySelector(".prev").onclick = () => go(i - 1);
+  sl.querySelector(".next").onclick = () => go(i + 1);
+  sb.textContent = stop ? "▶" : "❚❚";
+  sb.onclick = () => {
+    stop = !stop;
+    sb.textContent = stop ? "▶" : "❚❚";
+  };
+  sl.onmouseenter = sl.onfocusin = () => (hold = true);
+  sl.onmouseleave = sl.onfocusout = () => (hold = false);
+  setInterval(() => {
+    if (!stop && !hold) go(i + 1);
+  }, 5000);
+  go(0);
+}
+document
+  .querySelectorAll(".ask-mina")
+  .forEach((b) => (b.onclick = () => toggle(true)));
+
+// অভিযোগ/পরামর্শ ফরম
+if (document.getElementById("fb"))
+  (() => {
+    // সার্ভার প্রস্তুত হলে এখানে তার ঠিকানা দিন, যেমন "/api/feedback"
+    const ENDPOINT = "";
+    const f = document.getElementById("fb"),
+      d = document.getElementById("done"),
+      n = f.elements,
+      c = document.getElementById("count");
+    const show = (t, m) => {
+      d.querySelector("#dt").textContent = t;
+      d.querySelector("#dm").textContent = m;
+      d.querySelector(".tick").hidden = t.startsWith("জমা হয়নি");
+      d.showModal();
+    };
+    n.details.oninput = () =>
+      (c.textContent = n.details.value.length + " / 1500");
+    n.file.onchange = () =>
+      n.file.setCustomValidity(
+        n.file.files[0]?.size > 2 * 1048576 ? "ফাইলটি ২ MB-এর বেশি।" : "",
+      );
+    f.onreset = () => {
+      n.file.setCustomValidity("");
+      c.textContent = "0 / 1500";
+    };
+    d.querySelector("button").onclick = () => d.close();
+    f.onsubmit = async (e) => {
+      e.preventDefault();
+      const b = f.querySelector(".ask-send"),
+        type = n.type.value,
+        name = n.name.value.trim();
+      if (!ENDPOINT) {
+        show(
+          "ফরম যাচাই সম্পন্ন",
+          `ধন্যবাদ, ${name}। আপনার ${type} সঠিকভাবে পূরণ হয়েছে। এটি প্রদর্শনী সংস্করণ, তাই বার্তাটি এখনো কোনো দপ্তরে পাঠানো হয়নি।`,
+        );
+        return;
+      }
+      b.disabled = true;
+      try {
+        const r = await fetch(ENDPOINT, {
+          method: "POST",
+          body: new FormData(f),
+        });
+        if (!r.ok) throw 0;
+        f.reset();
+        show(
+          "সফলভাবে জমা হয়েছে",
+          `ধন্যবাদ, ${name}। আপনার ${type} আমরা গ্রহণ করেছি। প্রয়োজনে আপনার সাথে যোগাযোগ করা হবে।`,
+        );
+      } catch (x) {
+        show(
+          "জমা হয়নি",
+          "সংযোগে সমস্যা হয়েছে। আপনার লেখা ফরমে রয়েছে, কিছুক্ষণ পরে আবার চেষ্টা করুন।",
+        );
+      }
+      b.disabled = false;
+    };
+  })();

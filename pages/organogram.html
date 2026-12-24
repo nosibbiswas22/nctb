@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="https://nctb.gov.bd/site-assets/images/logo.png" />
+    <title>অর্গানোগ্রাম | এনসিটিবি</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <style>
+      .org-meta {
+        font-size: 14px;
+        color: var(--mute);
+        margin-bottom: 16px;
+      }
+      .org-img-wrap {
+        margin: 14px 0 22px;
+        text-align: center;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px;
+        background: #fff;
+      }
+      .org-img-wrap img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+        border-radius: 4px;
+      }
+      .org-img-link {
+        display: inline-block;
+        margin-top: 10px;
+        font-size: 14px;
+        font-weight: 700;
+        color: #0a5c43;
+        text-decoration: underline;
+      }
+      .org-chart {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        margin: 18px 0 24px;
+      }
+      .org-node {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-top: 4px solid var(--green);
+        border-radius: 8px;
+        padding: 12px 18px;
+        text-align: center;
+        font-weight: 700;
+        font-size: 15px;
+        color: var(--ink);
+        min-width: 180px;
+      }
+      .org-node.head-node {
+        background: var(--green);
+        color: var(--bg);
+        border-color: var(--green);
+        padding: 14px 28px;
+        font-size: 17px;
+      }
+      .org-line-v {
+        width: 2px;
+        height: 22px;
+        background: var(--line);
+      }
+      .org-branches {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+        gap: 12px;
+        padding-top: 16px;
+        border-top: 2px solid var(--line);
+      }
+      .org-sub {
+        margin-top: 16px;
+        display: flex;
+        justify-content: center;
+        width: 100%;
+      }
+      .org-node.sec-node {
+        border-top-color: var(--red);
+      }
+      .org-stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 12px;
+        margin: 14px 0 18px;
+      }
+      .org-stat {
+        background: var(--bg);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px 14px;
+        text-align: center;
+      }
+      .org-stat strong {
+        display: block;
+        font-size: 20px;
+        color: var(--green);
+      }
+      .org-stat span {
+        font-size: 14px;
+        color: var(--mute);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="hero">
+        <div class="wrap">
+          <h1>অর্গানোগ্রাম</h1>
+        </div>
+      </div>
+      <div class="wrap">
+        <section class="panel bn">
+          <h2>সাংগঠনিক কাঠামো</h2>
+          <p class="org-meta">
+            অফিসিয়াল পাতায় সর্বশেষ হালনাগাদ: মঙ্গলবার, ২৪ সেপ্টেম্বর, ২০১৯ এ ১১:৩৬ AM
+          </p>
+
+          <h2>প্রধান পদবিন্যাস</h2>
+          <div class="org-chart" aria-label="এনসিটিবি প্রধান পদবিন্যাস">
+            <div class="org-node head-node">চেয়ারম্যান</div>
+            <div class="org-line-v" aria-hidden="true"></div>
+            <div class="org-branches">
+              <div class="org-node">সদস্য (শিক্ষাক্রম)</div>
+              <div class="org-node">সদস্য (প্রাথমিক শিক্ষাক্রম)</div>
+              <div class="org-node">সদস্য (পাঠ্যপুস্তক)</div>
+              <div class="org-node">সদস্য (অর্থ)</div>
+            </div>
+            <div class="org-sub">
+              <div class="org-node sec-node">সচিব</div>
+            </div>
+          </div>
+
+          <h2>জনবল সংক্ষিপ্ত বিবরণ</h2>
+          <div class="org-stats">
+            <div class="org-stat">
+              <strong>৪টি</strong>
+              <span>বর্তমান উইং</span>
+            </div>
+            <div class="org-stat">
+              <strong>৩১১</strong>
+              <span>মোট জনবল</span>
+            </div>
+            <div class="org-stat">
+              <strong>৭৭টি</strong>
+              <span>১ম শ্রেণির পদ</span>
+            </div>
+            <div class="org-stat">
+              <strong>২৯টি</strong>
+              <span>২য় শ্রেণির পদ</span>
+            </div>
+            <div class="org-stat">
+              <strong>১০৯টি</strong>
+              <span>৩য় শ্রেণির পদ</span>
+            </div>
+            <div class="org-stat">
+              <strong>৫৯ জন</strong>
+              <span>৪র্থ শ্রেণি</span>
+            </div>
+          </div>
+          
+          <div class="org-img-wrap">
+            <a
+              href="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nctb/2024/12/5cafcc23436041e99db6df0fa213dd11.png"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nctb/2024/12/5cafcc23436041e99db6df0fa213dd11.png"
+                alt="জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ডের সাংগঠনিক কাঠামো (অর্গানোগ্রাম)"
+                loading="lazy"
+              />
+            </a>
+            <a
+              class="org-img-link"
+              href="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nctb/2024/12/5cafcc23436041e99db6df0fa213dd11.png"
+              target="_blank"
+              rel="noopener noreferrer"
+              >পূর্ণ আকারের ছবি দেখুন ↗</a
+            >
+          </div>
+
+          <p class="source">
+            <a
+              data-ext
+              href="https://nctb.gov.bd/pages/organograms/6922d921933eb65569dfcead"
+              >অফিসিয়াল সাইটে মূল নথি দেখুন ↗</a
+            >
+          </p>
+        </section>
+      </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
+    <script src="../assets/js/layout.js"></script>
+    <script src="../assets/js/app.js"></script>
+  </body>
+</html>

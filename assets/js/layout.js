@@ -1,20 +1,6 @@
-<!doctype html>
-<html lang="bn">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href="https://nctb.gov.bd/site-assets/images/logo.png" />
-    <title>
-      অভ্যন্তরীণ ই-সেবাসমূহ | জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)
-    </title>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <div class="top">
+// সব পাতার সাধারণ হেডার, ফুটার ও চ্যাট
+(()=>{const sub=location.pathname.includes('/pages/'),P=sub?'':'pages/',H=sub?'../index.html':'index.html',A=(sub?'../':'')+'assets/images/';
+document.body.insertAdjacentHTML('afterbegin',`<div class="top">
       <div class="wrap">
         <span>গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
         <span
@@ -27,68 +13,48 @@
     </div>
     <header class="head">
       <div class="wrap">
-        <a class="brand" href="index.html"
+        <a class="brand" href="${H}"
           ><img
             src="https://nctb.gov.bd/site-assets/images/logo.png"
             alt=""
             onerror="this.remove()"
           />জাতীয় শিক্ষাক্রম ও<br />পাঠ্যপুস্তক বোর্ড</a
         >
-        <button id="menu" aria-expanded="false">মেনু</button>
+        <button id="menu" aria-expanded="false" aria-label="মেনু"><span></span><span></span><span></span></button>
         <nav>
-          <a href="index.html"><i data-lucide="house"></i>হোম</a
-          ><a href="books.html"><i data-lucide="book-open"></i>পাঠ্যপুস্তক</a
-          ><a href="curriculum.html"
+          <a href="${H}"
+            ><i data-lucide="house"></i>হোম</a
+          ><a href="${P}books.html"><i data-lucide="book-open"></i>পাঠ্যপুস্তক</a
+          ><a href="${P}curriculum.html"
             ><i data-lucide="graduation-cap"></i>শিক্ষাক্রম</a
-          ><a href="notices.html"><i data-lucide="bell"></i>নোটিশ</a
-          ><a href="about.html"><i data-lucide="landmark"></i>এনসিটিবি</a
-          ><a href="contact.html"><i data-lucide="phone"></i>যোগাযোগ</a>
+          ><a href="${P}notices.html"><i data-lucide="bell"></i>নোটিশ</a
+          ><a href="${P}about.html"><i data-lucide="landmark"></i>এনসিটিবি</a
+          ><a href="${P}contact.html"><i data-lucide="phone"></i>যোগাযোগ</a>
         </nav>
       </div>
     </header>
 
-    <main>
-      <div class="hero">
-        <div class="wrap"><h1>অভ্যন্তরীণ ই-সেবাসমূহ</h1></div>
-      </div>
-      <div class="wrap">
-        <section>
-          <div class="box">
-            <h2>অভ্যন্তরীণ ই-সেবাসমূহ</h2>
-            <a class="row" href="https://mail.nctb.gov.bd">ওয়েব মেইল</a
-            ><a
-              class="row"
-              href="https://nctb.gov.bd/pages/static-pages/6922dba5933eb65569e0b870"
-              >হেল্পডেস্ক</a
-            ><a
-              class="row all"
-              href="https://nctb.gov.bd/pages/internal-eservices"
-              >সকল ই-সেবা (মূল ওয়েবসাইট)</a
-            >
-          </div>
-        </section>
-      </div>
-    </main>
-    <footer id="contact">
+    `);
+document.querySelector('main').insertAdjacentHTML('afterend',`<footer id="contact">
       <div class="scene">
-        <img class="trees" src="trees.webp" alt="" /><img
+        <img class="trees" src="${A}trees.webp" alt="" /><img
           class="minar"
-          src="minar.webp"
+          src="${A}minar.webp"
           alt="শহিদ মিনার"
         />
       </div>
       <div class="wrap cols">
         <div>
           <h3>দ্রুত লিংক</h3>
-          <a href="books.html">পাঠ্যপুস্তক</a><a href="notices.html">নোটিশ</a
-          ><a href="about.html">এনসিটিবি সম্পর্কে</a>
+          <a href="${P}books.html">পাঠ্যপুস্তক</a><a href="${P}notices.html">নোটিশ</a
+          ><a href="${P}about.html">এনসিটিবি সম্পর্কে</a>
         </div>
         <div>
           <h3>জরুরি নম্বর:</h3>
           <a href="tel:333">সরকারি তথ্য ৩৩৩</a
           ><a href="tel:999">জরুরি সেবা ৯৯৯</a
           ><a href="tel:102">ফায়ার সার্ভিস ১০২</a
-          ><a class="more" href="emergency.html">সব জরুরি নম্বর দেখুন</a>
+          ><a class="more" href="${P}emergency.html">সব জরুরি নম্বর দেখুন</a>
         </div>
         <div>
           <h3>পরিকল্পনা এবং বাস্তবায়ন</h3>
@@ -114,11 +80,11 @@
     </footer>
 
     <button id="fab" aria-expanded="false" aria-controls="chat">
-      <i data-lucide="message-circle"></i><span>মিনাকে জিজ্ঞেস করুন</span>
+      <img src="${A}agent-mina.webp" alt=""><span>মিনাকে জিজ্ঞেস করুন</span>
     </button>
     <div id="chat" role="dialog" aria-label="মিনা সহায়ক" hidden>
       <div class="chead">
-        <span class="ava"><i data-lucide="bot"></i></span>
+        <span class="ava"><img src="${A}agent-mina.webp" alt="মিনা"></span>
         <div class="who">
           <strong>মিনা</strong><small>স্বয়ংক্রিয় সহায়ক</small>
         </div>
@@ -137,7 +103,7 @@
         /><button aria-label="পাঠান"><i data-lucide="send"></i></button>
       </form>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
-    <script src="app.js"></script>
-  </body>
-</html>
+    `);
+const here=location.pathname.split('/').pop()||'index.html';
+document.querySelectorAll('.head nav a').forEach(a=>{if(a.getAttribute('href').split('/').pop()===here)a.setAttribute('aria-current','page')});
+})();
