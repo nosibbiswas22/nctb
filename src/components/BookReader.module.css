@@ -1,0 +1,16 @@
+.reader { display: flex; flex-direction: column; align-items: center; gap: 16px; width: 100%; overflow: hidden; padding: 16px 0; }
+.reader:fullscreen { background: #fff; overflow: auto; }
+:global(.dark) .reader:fullscreen { background: #111; }
+.stage { width: 100%; max-width: 1040px; transition: transform .5s; }
+.leaf { background: #fff; overflow: hidden; box-shadow: inset 0 0 24px rgba(0, 0, 0, .08); }
+.leaf canvas { display: block; width: 100%; height: 100%; object-fit: contain; }
+.single { width: min(100%, 560px); margin: 0 auto; box-shadow: 0 8px 30px rgba(0, 0, 0, .2); }
+.preview { width: 100%; height: 75vh; border: 0; }
+.toolbar, .group { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; }
+.toolbar { column-gap: 24px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 44px; padding: 0 10px; border: 1px solid #8886; border-radius: 8px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.btn:disabled { opacity: .35; cursor: default; }
+.count { min-width: 110px; text-align: center; font-weight: 700; }
+.go { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.input { width: 64px; height: 44px; text-align: center; border: 1px solid #8886; border-radius: 8px; background: transparent; color: inherit; font: inherit; }
+.hint { margin: 0; text-align: center; font-size: .9em; opacity: .75; }

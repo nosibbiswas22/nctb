@@ -1,0 +1,36 @@
+/* Layout, fullscreen and toolbar fixes for BookReader */
+.stage { width: 100%; max-width: 1040px; margin-inline: auto; flex-shrink: 0; }
+.stage[hidden] { display: none !important; }
+/* let a finger scroll the page up and down over the book */
+.stage, .stage * { touch-action: pan-y !important; }
+
+.full {
+  position: fixed; inset: 0; z-index: 9999; box-sizing: border-box;
+  width: 100%; max-width: none; margin: 0; padding: 8px;
+  display: flex; flex-direction: column; align-items: center; justify-content: safe center; gap: 8px;
+  overflow: auto; background: #14201b; color: #fff;
+}
+/* two pages side by side on wide screens, one on tall screens */
+.full .stage { max-width: min(100%, calc((100vh - 90px) / var(--ratio, 1.414) * 2)); }
+@media (orientation: portrait) {
+  .full .stage { max-width: min(100%, calc((100vh - 140px) / var(--ratio, 1.414))); }
+}
+.full .hint { display: none; }
+
+.bar { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; margin-top: 12px; }
+.bar .group {
+  display: flex; align-items: center; gap: 4px; margin: 0; padding: 4px;
+  background: #fff; color: #17251f; border: 1px solid #d5ddd9; border-radius: 12px;
+}
+.bar .btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 40px; height: 40px; padding: 0 10px;
+  background: transparent; color: inherit; border: 0; border-radius: 8px; box-shadow: none; cursor: pointer;
+}
+.bar .btn:hover:not(:disabled) { background: #e3f1ea; color: #0a6b4a; }
+.bar .btn:focus-visible { outline: 2px solid #0a6b4a; outline-offset: 1px; }
+.bar .btn:disabled { opacity: .35; cursor: default; }
+.bar .primary { background: #0a6b4a; color: #fff; }
+.bar .primary:hover:not(:disabled) { background: #08563b; color: #fff; }
+.bar input { width: 64px; height: 36px; margin-left: 8px; text-align: center; border: 1px solid #c4cfc9; border-radius: 8px; }
+.bar label { padding-left: 8px; }
