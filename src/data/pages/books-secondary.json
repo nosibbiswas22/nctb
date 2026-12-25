@@ -1,0 +1,88 @@
+{
+ "title": "মাধ্যমিক ও উচ্চ মাধ্যমিক পাঠ্যপুস্তক ২০২৬",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap bn-all"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "শ্রেণি বেছে নিন"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "grid"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/books-class6"
+         },
+         "children": [
+          "ষষ্ঠ শ্রেণি"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/books-hsc"
+         },
+         "children": [
+          "একাদশ-দ্বাদশ শ্রেণি"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "সপ্তম থেকে দশম শ্রেণি"
+       ]
+      },
+      {
+       "tag": "p",
+       "children": [
+        "এই শ্রেণিগুলোর বই অফিসিয়াল সাইটে পাওয়া যাবে।"
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "source"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "data-ext": "",
+          "href": "https://nctb.gov.bd/pages/static-pages/695b98afc4774958d7b7044c"
+         },
+         "children": [
+          "অফিসিয়াল তালিকা খুলুন ↗"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

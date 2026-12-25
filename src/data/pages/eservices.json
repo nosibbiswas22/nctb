@@ -1,0 +1,63 @@
+{
+ "title": "অভ্যন্তরীণ ই-সেবাসমূহ",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "div",
+       "props": {
+        "className": "box"
+       },
+       "children": [
+        {
+         "tag": "h2",
+         "children": [
+          "অভ্যন্তরীণ ই-সেবাসমূহ"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "row",
+          "href": "https://mail.nctb.gov.bd"
+         },
+         "children": [
+          "ওয়েব মেইল"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "row",
+          "href": "/helpdesk"
+         },
+         "children": [
+          "হেল্পডেস্ক"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "row all",
+          "href": "/eservices"
+         },
+         "children": [
+          "সকল ই-সেবা (মূল ওয়েবসাইট)"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

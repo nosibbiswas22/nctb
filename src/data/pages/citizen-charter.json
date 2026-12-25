@@ -1,0 +1,627 @@
+{
+ "title": "সিটিজেন চার্টার",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "props": {
+      "className": "panel bn"
+     },
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "সিটিজেন চার্টার তালিকা"
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "charter-meta"
+       },
+       "children": [
+        " কনটেন্টটি শেষ হালনাগাদ করা হয়েছে: বুধবার, ২৪ এপ্রিল, ২০২৪ এ ০৮:৩৪ PM "
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "table-wrap"
+       },
+       "children": [
+        {
+         "tag": "table",
+         "props": {
+          "className": "charter-table"
+         },
+         "children": [
+          {
+           "tag": "thead",
+           "children": [
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "th",
+               "children": [
+                "ক্র"
+               ]
+              },
+              {
+               "tag": "th",
+               "children": [
+                "বিষয়বস্তু"
+               ]
+              },
+              {
+               "tag": "th",
+               "children": [
+                "প্রকাশের সময়কাল"
+               ]
+              },
+              {
+               "tag": "th",
+               "children": [
+                "ডাউনলোড"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "tbody",
+           "children": [
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "১"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "সিটিজেন চার্টার"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "date"
+               },
+               "children": [
+                "—"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nctb/2024/12/cffdb0fe3313484d8e41565a6547b6c9.pdf"
+                 },
+                 "children": [
+                  "ডাউনলোড↗"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "২"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "সিটিজেন চার্টার হালনাগাদকৃত (অক্টোবর-ডিসেম্বর, ২০২১)"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "date"
+               },
+               "children": [
+                "—"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "/citizen-charter"
+                 },
+                 "children": [
+                  "ডাউনলোড↗"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৩"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "সিটিজেন চার্টার হালনাগাদকৃত (জানুয়ারী-মার্চ, ২০২২)"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "date"
+               },
+               "children": [
+                "—"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "/citizen-charter"
+                 },
+                 "children": [
+                  "ডাউনলোড↗"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৪"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "সিটিজেন চার্টার হালনাগাদকৃত (এপ্রিল-জুন, ২০২২)"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "date"
+               },
+               "children": [
+                "—"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "/citizen-charter"
+                 },
+                 "children": [
+                  "ডাউনলোড↗"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৫"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "সিটিজেন চার্টার হালনাগাদকৃত (জুলাই-সেপ্টেম্বর, ২০২২)"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "date"
+               },
+               "children": [
+                "—"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "/citizen-charter"
+                 },
+                 "children": [
+                  "ডাউনলোড↗"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৬"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "সিটিজেন চার্টার হালনাগাদকৃত (অক্টোবর-ডিসেম্বর, ২০২২)"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "date"
+               },
+               "children": [
+                "—"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "/citizen-charter"
+                 },
+                 "children": [
+                  "ডাউনলোড↗"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৭"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "সিটিজেন চার্টার হালনাগাদকৃত (জানুয়ারি-মার্চ, ২০২৩)"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "date"
+               },
+               "children": [
+                "—"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "/citizen-charter"
+                 },
+                 "children": [
+                  "ডাউনলোড↗"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৮"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "সিটিজেন চার্টার হালনাগাদকৃত (এপ্রিল-জুন, ২০২৩)"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "date"
+               },
+               "children": [
+                "—"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "/citizen-charter"
+                 },
+                 "children": [
+                  "ডাউনলোড↗"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৯"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "সিটিজেন চার্টার হালনাগাদকৃত (জুলাই-সেপ্টেম্বর, ২০২৩)"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "date"
+               },
+               "children": [
+                "২৬/০৯/২০২৩"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "/citizen-charter"
+                 },
+                 "children": [
+                  "ডাউনলোড↗"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "১০"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "সিটিজেন চার্টার হালনাগাদকৃত (অক্টোবর-ডিসেম্বর, ২০২৩)"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "date"
+               },
+               "children": [
+                "২৮/১২/২০২৩"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "/citizen-charter"
+                 },
+                 "children": [
+                  "ডাউনলোড↗"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "১১"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "সিটিজেন চার্টার হালনাগাদকৃত (জানুয়ারি-মার্চ, ২০২৪)"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "date"
+               },
+               "children": [
+                "—"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "/citizen-charter"
+                 },
+                 "children": [
+                  "ডাউনলোড↗"
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "source"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "data-ext": "",
+          "href": "/citizen-charter"
+         },
+         "children": [
+          "অফিসিয়াল সাইটে মূল নথি দেখুন ↗"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

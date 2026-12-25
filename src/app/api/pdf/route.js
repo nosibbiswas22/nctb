@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
-import { books } from '@/data/books';
+import { findBookById } from '@/repositories/books';
 
 const STORAGE = 'https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/';
 
@@ -17,7 +17,8 @@ async function tryFetch(url, label, depth = 0) {
     const text = await res.text();
     // Large files: Drive first shows a "can't scan for viruses" page with a form
     const action = text.match(/<form[^>]+id="download-form"[^>]+action="([^"]+)"/)?.[1];
-    if (action && depth === 0) {
+    // Only follow the form if it points back to Google
+    if (action && depth === 0 && /^https:\/\/[\w.-]+\.(google|googleusercontent)\.com\//.test(action)) {
       const next = new URL(action);
       for (const [, name, value] of text.matchAll(/<input type="hidden" name="([^"]+)" value="([^"]*)"/g)) {
         next.searchParams.set(name, value);
@@ -39,7 +40,7 @@ export async function GET(request) {
   if (src?.startsWith(STORAGE) && new URL(src).href.startsWith(STORAGE)) {
     return (await tryFetch(src, 'storage')) || new Response('PDF unavailable', { status: 502 });
   }
-  if (!books.some((b) => b.id === id)) return new Response('Not allowed', { status: 400 });
+  if (!(await findBookById(id))) return new Response('Not allowed', { status: 400 });
 
   // 1. A copy saved in the project
   try {

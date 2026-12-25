@@ -1,0 +1,76 @@
+{
+ "title": "নোটিশ বোর্ড",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "props": {
+      "className": "panel"
+     },
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "খুঁজুন ও বাছাই করুন"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "search"
+       },
+       "children": [
+        {
+         "tag": "input",
+         "props": {
+          "id": "nq",
+          "type": "search",
+          "placeholder": "নোটিশের শিরোনাম লিখুন",
+          "aria-label": "নোটিশ খুঁজুন"
+         }
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "tabs",
+        "id": "tabs"
+       }
+      },
+      {
+       "tag": "div",
+       "props": {
+        "id": "list"
+       }
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "নোটিশ ও আবেদন"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "grid",
+        "data-group": "1"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

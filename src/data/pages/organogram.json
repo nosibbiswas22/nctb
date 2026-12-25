@@ -1,0 +1,319 @@
+{
+ "title": "অর্গানোগ্রাম",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "props": {
+      "className": "panel bn"
+     },
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "সাংগঠনিক কাঠামো"
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "org-meta"
+       },
+       "children": [
+        " অফিসিয়াল পাতায় সর্বশেষ হালনাগাদ: মঙ্গলবার, ২৪ সেপ্টেম্বর, ২০১৯ এ ১১:৩৬ AM "
+       ]
+      },
+      {
+       "tag": "h2",
+       "children": [
+        "প্রধান পদবিন্যাস"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "org-chart",
+        "aria-label": "এনসিটিবি প্রধান পদবিন্যাস"
+       },
+       "children": [
+        {
+         "tag": "div",
+         "props": {
+          "className": "org-node head-node"
+         },
+         "children": [
+          "চেয়ারম্যান"
+         ]
+        },
+        {
+         "tag": "div",
+         "props": {
+          "className": "org-line-v",
+          "aria-hidden": "true"
+         }
+        },
+        {
+         "tag": "div",
+         "props": {
+          "className": "org-branches"
+         },
+         "children": [
+          {
+           "tag": "div",
+           "props": {
+            "className": "org-node"
+           },
+           "children": [
+            "সদস্য (শিক্ষাক্রম)"
+           ]
+          },
+          {
+           "tag": "div",
+           "props": {
+            "className": "org-node"
+           },
+           "children": [
+            "সদস্য (প্রাথমিক শিক্ষাক্রম)"
+           ]
+          },
+          {
+           "tag": "div",
+           "props": {
+            "className": "org-node"
+           },
+           "children": [
+            "সদস্য (পাঠ্যপুস্তক)"
+           ]
+          },
+          {
+           "tag": "div",
+           "props": {
+            "className": "org-node"
+           },
+           "children": [
+            "সদস্য (অর্থ)"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "props": {
+          "className": "org-sub"
+         },
+         "children": [
+          {
+           "tag": "div",
+           "props": {
+            "className": "org-node sec-node"
+           },
+           "children": [
+            "সচিব"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "h2",
+       "children": [
+        "জনবল সংক্ষিপ্ত বিবরণ"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "org-stats"
+       },
+       "children": [
+        {
+         "tag": "div",
+         "props": {
+          "className": "org-stat"
+         },
+         "children": [
+          {
+           "tag": "strong",
+           "children": [
+            "৪টি"
+           ]
+          },
+          {
+           "tag": "span",
+           "children": [
+            "বর্তমান উইং"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "props": {
+          "className": "org-stat"
+         },
+         "children": [
+          {
+           "tag": "strong",
+           "children": [
+            "৩১১"
+           ]
+          },
+          {
+           "tag": "span",
+           "children": [
+            "মোট জনবল"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "props": {
+          "className": "org-stat"
+         },
+         "children": [
+          {
+           "tag": "strong",
+           "children": [
+            "৭৭টি"
+           ]
+          },
+          {
+           "tag": "span",
+           "children": [
+            "১ম শ্রেণির পদ"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "props": {
+          "className": "org-stat"
+         },
+         "children": [
+          {
+           "tag": "strong",
+           "children": [
+            "২৯টি"
+           ]
+          },
+          {
+           "tag": "span",
+           "children": [
+            "২য় শ্রেণির পদ"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "props": {
+          "className": "org-stat"
+         },
+         "children": [
+          {
+           "tag": "strong",
+           "children": [
+            "১০৯টি"
+           ]
+          },
+          {
+           "tag": "span",
+           "children": [
+            "৩য় শ্রেণির পদ"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "props": {
+          "className": "org-stat"
+         },
+         "children": [
+          {
+           "tag": "strong",
+           "children": [
+            "৫৯ জন"
+           ]
+          },
+          {
+           "tag": "span",
+           "children": [
+            "৪র্থ শ্রেণি"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "org-img-wrap"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "href": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nctb/2024/12/5cafcc23436041e99db6df0fa213dd11.png",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+         },
+         "children": [
+          {
+           "tag": "img",
+           "props": {
+            "src": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nctb/2024/12/5cafcc23436041e99db6df0fa213dd11.png",
+            "alt": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ডের সাংগঠনিক কাঠামো (অর্গানোগ্রাম)",
+            "loading": "lazy"
+           }
+          }
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "org-img-link",
+          "href": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nctb/2024/12/5cafcc23436041e99db6df0fa213dd11.png",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+         },
+         "children": [
+          "পূর্ণ আকারের ছবি দেখুন ↗"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "source"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "data-ext": "",
+          "href": "/organogram"
+         },
+         "children": [
+          "অফিসিয়াল সাইটে মূল নথি দেখুন ↗"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

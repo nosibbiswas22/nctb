@@ -1,0 +1,69 @@
+{
+ "title": "অফিস আদেশ",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "props": {
+      "className": "panel bn"
+     },
+     "children": [
+      {
+       "tag": "ul",
+       "children": [
+        {
+         "tag": "li",
+         "children": [
+          "অনাপত্তি পত্র (NOC)"
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          "বিদেশ ভ্রমণ ও ছুটি"
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          "প্রশিক্ষণ ও কর্মশালা"
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          "কমিটি গঠন"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "source"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "data-ext": "",
+          "href": "https://nctb.gov.bd/"
+         },
+         "children": [
+          "অফিসিয়াল সাইটে মূল নথি দেখুন ↗"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

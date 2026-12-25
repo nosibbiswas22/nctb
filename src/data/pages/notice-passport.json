@@ -1,0 +1,46 @@
+{
+ "title": "ই-পাসপোর্ট অনুমতির অফিস আদেশ",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "props": {
+      "className": "panel bn"
+     },
+     "children": [
+      {
+       "tag": "p",
+       "children": [
+        "প্রকাশ: ০৩-১১-২০২৬। বিভাগ: বিভিন্ন আদেশ।"
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "source"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "data-ext": "",
+          "href": "https://nctb.gov.bd/"
+         },
+         "children": [
+          "অফিসিয়াল সাইটে মূল নথি দেখুন ↗"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

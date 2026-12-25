@@ -1,0 +1,46 @@
+{
+ "title": "২০২২ শিক্ষাবর্ষের পাঠ্যপুস্তক",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "props": {
+      "className": "panel bn"
+     },
+     "children": [
+      {
+       "tag": "p",
+       "children": [
+        "বই ডাউনলোডের ফাইল অফিসিয়াল পাতায় শ্রেণি ও ভার্সন অনুযায়ী দেওয়া আছে।"
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "source"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "data-ext": "",
+          "href": "/books-2022"
+         },
+         "children": [
+          "অফিসিয়াল সাইটে মূল নথি দেখুন ↗"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

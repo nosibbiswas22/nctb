@@ -1,0 +1,81 @@
+{
+ "title": "শিক্ষাক্রম ও মূল্যায়ন",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "স্তর অনুযায়ী শিক্ষাক্রম"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "grid"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/curriculum-primary"
+         },
+         "children": [
+          "প্রাক-প্রাথমিক ও প্রাথমিক"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/curriculum-secondary"
+         },
+         "children": [
+          "মাধ্যমিক"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/curriculum-higher"
+         },
+         "children": [
+          "উচ্চ মাধ্যমিক"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "সহায়িকা, সিলেবাস ও মূল্যায়ন"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "grid",
+        "data-group": "0"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

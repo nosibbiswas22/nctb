@@ -1,0 +1,88 @@
+{
+ "title": "ষষ্ঠ শ্রেণির পাঠ্যপুস্তক ২০২৬",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap bn-all"
+   },
+   "children": [
+    {
+     "tag": "div",
+     "props": {
+      "className": "obar"
+     },
+     "children": [
+      {
+       "tag": "input",
+       "props": {
+        "id": "bq",
+        "type": "search",
+        "placeholder": "বইয়ের নাম লিখুন",
+        "aria-label": "বই খুঁজুন"
+       }
+      },
+      {
+       "tag": "select",
+       "props": {
+        "id": "bver",
+        "aria-label": "ভার্সন"
+       },
+       "children": [
+        {
+         "tag": "option",
+         "props": {
+          "value": "bn"
+         },
+         "children": [
+          "বাংলা ভার্সন"
+         ]
+        },
+        {
+         "tag": "option",
+         "props": {
+          "value": "en"
+         },
+         "children": [
+          "ইংরেজি ভার্সন"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "div",
+       "props": {
+        "className": "bgrid",
+        "data-books": "six"
+       }
+      }
+     ]
+    },
+    {
+     "tag": "p",
+     "props": {
+      "className": "source"
+     },
+     "children": [
+      {
+       "tag": "a",
+       "props": {
+        "data-ext": "",
+        "href": "https://nctb.gov.bd/pages/static-pages/695b987ac4774958d7b7040b"
+       },
+       "children": [
+        "অফিসিয়াল সাইটের মূল তালিকা ↗"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

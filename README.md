@@ -41,42 +41,35 @@ npm start
 
 ## Project structure
 
-Main files:
-
 ```text
-components/
-  Books.js                        Class shelf, filters and book grid
-  BookReader.js                   PDF flipbook reader
-  BookReader.module.css           Reader styles
-  BookReaderControls.module.css   Fullscreen and toolbar styles
-data/
-  books.js                        Book list and ethnic-group names
-  site.js                         Class buttons and site data
+messages/            UI text: bn.json, en.json (next-intl)
+src/
+  app/[locale]/      One folder per page, grouped by section: (books), (curriculum), (notices), (about), (contact)
+  app/api/pdf/       PDF proxy for the reader
+  components/        books, chat, common, content, home, layout, notices, officers, reader
+  config/routes.json Page titles and parents (drives breadcrumbs)
+  data/              JSON records and page content
+  i18n/              Locale routing and data translations (content-en.json)
+  models/            Record definitions
+  repositories/      The only code that reads records
+  proxy.js           Locale handling
 ```
 
-## Adding a book
+## How a request flows
 
-Add an object to the `books` array in `data/books.js`:
+`proxy.js` picks the locale, the page asks a repository for data, the model fills in defaults, and components render it. Bangla URLs have no prefix (`/books`); English uses `/en/books`.
 
-```js
-{
-  "list": "seven",            // group used by class book lists
-  "cls": 7,                   // 0 = pre-primary, 9 = classes 9–10, 11 = classes 11–12
-  "name": "গণিত",
-  "id": "GOOGLE_DRIVE_FILE_ID",
-  "versions": ["bn"],         // "bn", "en" or both
-  "tribe": ""                 // ethnic group name, if any
-}
-```
+## Common tasks
 
-Optional fields:
+- **Add a book:** add an object to `src/data/books.json` (fields are listed in `src/models/book.js`). The Drive file must be viewable by anyone with the link.
+- **Add a page:** add `src/data/pages/<slug>.json`, copy a `page.js` into `src/app/[locale]/(section)/<slug>/` and change the slug, then add it to `src/config/routes.json`.
+- **Add UI text:** add the same key to both files in `messages/`.
+- **Translate data:** add the Bangla text and its English to `src/i18n/content-en.json`.
+- **Add a menu item:** edit `nav` in `src/components/layout/Layout.js` and the `nav` messages.
 
-| Field | Values | Default |
-|---|---|---|
-| `level` | `"ebtedayi"`, `"dakhil"`, `"vocational"` | General (সাধারণ) |
-| `year` | For example `2025` | 2026 |
+## Adding a database later
 
-The Drive file must be viewable by anyone with the link.
+Replace the bodies of the functions in `src/repositories/` with queries that return the shapes in `src/models/`. Home slides, classes and chat rules are still imported directly from `src/data/`; move them behind a repository if they need to be editable.
 
 ## Content status
 

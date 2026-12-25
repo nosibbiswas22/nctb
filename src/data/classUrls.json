@@ -1,0 +1,8 @@
+{
+ "guide": "/teacher-guide",
+ "primary": "/curriculum-primary",
+ "secondary": "/curriculum-secondary",
+ "higher": "/curriculum-higher",
+ "assessment": "/primary-assessment",
+ "syllabus": "/syllabus"
+}

@@ -1,0 +1,438 @@
+{
+ "title": "সকল ফরম",
+ "intro": "ডাউনলোডযোগ্য ফরম ও আবেদনপত্র।",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap bn-all"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "props": {
+      "className": "panel bn"
+     },
+     "children": [
+      {
+       "tag": "p",
+       "children": [
+        "দপ্তরে জমা দেওয়ার ফরম ও আবেদনপত্রের তালিকা। এটি প্রদর্শনীর জন্য তৈরি তালিকা; মূল নথি অফিসিয়াল সাইটে পাওয়া যাবে।"
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "source"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "data-ext": "",
+          "href": "https://nctb.gov.bd/"
+         },
+         "children": [
+          "অফিসিয়াল সাইটে মূল নথি দেখুন ↗"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "props": {
+      "className": "panel bn"
+     },
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "ডাউনলোডযোগ্য ফরম"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "table-wrap"
+       },
+       "children": [
+        {
+         "tag": "table",
+         "props": {
+          "className": "charter-table"
+         },
+         "children": [
+          {
+           "tag": "thead",
+           "children": [
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "th",
+               "children": [
+                "ক্র"
+               ]
+              },
+              {
+               "tag": "th",
+               "children": [
+                "ফরমের নাম"
+               ]
+              },
+              {
+               "tag": "th",
+               "children": [
+                "ব্যবহার"
+               ]
+              },
+              {
+               "tag": "th",
+               "children": [
+                "ডাউনলোড"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "tbody",
+           "children": [
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "১"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "ছুটি আবেদন ফরম"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "কর্মকর্তা ও কর্মচারী"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://nctb.gov.bd/"
+                 },
+                 "children": [
+                  "ডাউনলোড"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "২"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "পাসপোর্ট অনাপত্তি পত্র"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "কর্মকর্তা ও কর্মচারী"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://nctb.gov.bd/"
+                 },
+                 "children": [
+                  "ডাউনলোড"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৩"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "বই চাহিদা ফরম"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "শিক্ষা প্রতিষ্ঠান"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://nctb.gov.bd/"
+                 },
+                 "children": [
+                  "ডাউনলোড"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৪"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "টেন্ডার দরপত্র ফরম"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "ঠিকাদার"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://nctb.gov.bd/"
+                 },
+                 "children": [
+                  "ডাউনলোড"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৫"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "অভিযোগ ফরম"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "সকল ব্যবহারকারী"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://nctb.gov.bd/"
+                 },
+                 "children": [
+                  "ডাউনলোড"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৬"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "হেল্পডেস্ক অনুরোধ ফরম"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "সকল ব্যবহারকারী"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://nctb.gov.bd/"
+                 },
+                 "children": [
+                  "ডাউনলোড"
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "সহায়ক পাতা"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "grid"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/helpdesk"
+         },
+         "children": [
+          "হেল্পডেস্ক"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/notices"
+         },
+         "children": [
+          "নোটিশ"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/citizen-charter"
+         },
+         "children": [
+          "সিটিজেন চার্টার"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/officers"
+         },
+         "children": [
+          "কর্মকর্তাবৃন্দ"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

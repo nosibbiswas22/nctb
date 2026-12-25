@@ -1,0 +1,81 @@
+{
+ "title": "এনসিটিবি সম্পর্কে",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "প্রতিষ্ঠান"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "grid",
+        "data-group": "2"
+       }
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "লক্ষ্য ও কাঠামো"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "grid"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/vision"
+         },
+         "children": [
+          "ভিশন ও মিশন"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/functions"
+         },
+         "children": [
+          "কার্যাবলী"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/organogram"
+         },
+         "children": [
+          "অর্গানোগ্রাম"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

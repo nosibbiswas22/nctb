@@ -1,0 +1,236 @@
+{
+ "title": "কর্মস্থল ত্যাগের অনুমতি সংক্রান্ত অফিস আদেশ",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap bn-all"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "props": {
+      "className": "panel"
+     },
+     "children": [
+      {
+       "tag": "dl",
+       "props": {
+        "className": "nmeta"
+       },
+       "children": [
+        {
+         "tag": "div",
+         "children": [
+          {
+           "tag": "dt",
+           "children": [
+            "স্মারক নং"
+           ]
+          },
+          {
+           "tag": "dd",
+           "children": [
+            "৪১৬০"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "children": [
+          {
+           "tag": "dt",
+           "children": [
+            "প্রকাশের তারিখ"
+           ]
+          },
+          {
+           "tag": "dd",
+           "children": [
+            "২২-১১-২০২৬"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "children": [
+          {
+           "tag": "dt",
+           "children": [
+            "ধরন"
+           ]
+          },
+          {
+           "tag": "dd",
+           "children": [
+            "অফিস আদেশ (সাধারণ)"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "children": [
+          {
+           "tag": "dt",
+           "children": [
+            "প্রকাশকারী"
+           ]
+          },
+          {
+           "tag": "dd",
+           "children": [
+            "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "p",
+       "children": [
+        "আদেশের পূর্ণ বিবরণ, প্রযোজ্য ব্যক্তি ও শর্ত নিচের মূল নথিতে দেখুন।"
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "ndl"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nctb/2026/10/89802494-146c-4cf9-be73-125d8f5f418f.pdf",
+          "target": "_blank",
+          "rel": "noopener"
+         },
+         "children": [
+          "PDF খুলুন / ডাউনলোড"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/notices"
+         },
+         "children": [
+          "সব নোটিশ"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "props": {
+      "className": "reader",
+      "data-local": "../assets/docs/notice-leave.pdf",
+      "data-pdf": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nctb/2026/10/89802494-146c-4cf9-be73-125d8f5f418f.pdf"
+     },
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "মূল নথি"
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "id": "fstat",
+        "role": "status"
+       },
+       "children": [
+        "নথি লোড হচ্ছে…"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "bookwrap"
+       },
+       "children": [
+        {
+         "tag": "div",
+         "props": {
+          "id": "book"
+         }
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "fbar",
+        "hidden": true
+       },
+       "children": [
+        {
+         "tag": "button",
+         "props": {
+          "type": "button",
+          "id": "fprev"
+         },
+         "children": [
+          "‹ আগের"
+         ]
+        },
+        {
+         "tag": "span",
+         "props": {
+          "id": "fnum",
+          "aria-live": "polite"
+         }
+        },
+        {
+         "tag": "button",
+         "props": {
+          "type": "button",
+          "id": "fnext"
+         },
+         "children": [
+          "পরের ›"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "fhint",
+        "hidden": true
+       },
+       "children": [
+        "পাতা ওল্টাতে কোণা ধরে টানুন, সোয়াইপ করুন বা কিবোর্ডের ← → চাপুন।"
+       ]
+      },
+      {
+       "tag": "iframe",
+       "props": {
+        "id": "fframe",
+        "title": "নথির প্রিভিউ",
+        "hidden": true
+       }
+      },
+      {
+       "tag": "p",
+       "props": {
+        "id": "ffall",
+        "className": "fhint",
+        "hidden": true
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

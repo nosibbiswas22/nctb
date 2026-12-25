@@ -1,0 +1,761 @@
+{
+ "title": "হেল্পডেস্ক",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap bn-all"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "কী বিষয়ে সাহায্য চান?"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "grid"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/books"
+         },
+         "children": [
+          "পাঠ্যপুস্তক"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/curriculum"
+         },
+         "children": [
+          "শিক্ষাক্রম ও সিলেবাস"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/notices"
+         },
+         "children": [
+          "নোটিশ"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/eservices"
+         },
+         "children": [
+          "ই-সেবা"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/officers"
+         },
+         "children": [
+          "কর্মকর্তাবৃন্দ"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/emergency"
+         },
+         "children": [
+          "জরুরি নম্বর"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "আরও সাহায্য"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "grid"
+       },
+       "children": [
+        {
+         "tag": "button",
+         "props": {
+          "className": "link ask-mina",
+          "type": "button"
+         },
+         "children": [
+          "মিনাকে জিজ্ঞেস করুন"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "tel:333"
+         },
+         "children": [
+          "সরকারি তথ্য ও সেবা: ৩৩৩"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "props": {
+      "className": "faq"
+     },
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "সাধারণ সমস্যার সমাধান"
+       ]
+      },
+      {
+       "tag": "details",
+       "children": [
+        {
+         "tag": "summary",
+         "children": [
+          "পাঠ্যপুস্তক ডাউনলোড করব কীভাবে?"
+         ]
+        },
+        {
+         "tag": "ol",
+         "children": [
+          {
+           "tag": "li",
+           "children": [
+            "পাঠ্যপুস্তক পাতা খুলুন।"
+           ]
+          },
+          {
+           "tag": "li",
+           "children": [
+            "শ্রেণি বা শিক্ষাবর্ষ বেছে নিন।"
+           ]
+          },
+          {
+           "tag": "li",
+           "children": [
+            "অফিসিয়াল মূল নথির লিংকে যান।"
+           ]
+          },
+          {
+           "tag": "li",
+           "children": [
+            "ভার্সন ও বিষয় মিলিয়ে ফাইল নামান।"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "details",
+       "children": [
+        {
+         "tag": "summary",
+         "children": [
+          "সিলেবাস বা শিক্ষক সহায়িকা খুঁজব কীভাবে?"
+         ]
+        },
+        {
+         "tag": "ol",
+         "children": [
+          {
+           "tag": "li",
+           "children": [
+            "শিক্ষাক্রম পাতা খুলুন।"
+           ]
+          },
+          {
+           "tag": "li",
+           "children": [
+            "স্তর অথবা সহায়িকা বেছে নিন।"
+           ]
+          },
+          {
+           "tag": "li",
+           "children": [
+            "শিক্ষাবর্ষ মিলিয়ে দেখুন।"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "details",
+       "children": [
+        {
+         "tag": "summary",
+         "children": [
+          "কোনো নোটিশ খুঁজে পাচ্ছি না"
+         ]
+        },
+        {
+         "tag": "ol",
+         "children": [
+          {
+           "tag": "li",
+           "children": [
+            "নোটিশ পাতার খোঁজার ঘরে শিরোনামের একটি শব্দ লিখুন।"
+           ]
+          },
+          {
+           "tag": "li",
+           "children": [
+            "বিভাগ হিসেবে “সব” বেছে নিন।"
+           ]
+          },
+          {
+           "tag": "li",
+           "children": [
+            "পুরনো হলে অফিসিয়াল সাইটের আর্কাইভ দেখুন।"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "details",
+       "children": [
+        {
+         "tag": "summary",
+         "children": [
+          "চাকুরি বা টেন্ডারের তথ্য যাচাই করব কীভাবে?"
+         ]
+        },
+        {
+         "tag": "ol",
+         "children": [
+          {
+           "tag": "li",
+           "children": [
+            "বিজ্ঞপ্তির পাতা খুলুন।"
+           ]
+          },
+          {
+           "tag": "li",
+           "children": [
+            "মূল নথি থেকে শেষ তারিখ ও শর্ত পড়ুন।"
+           ]
+          },
+          {
+           "tag": "li",
+           "children": [
+            " অফিসিয়াল মাধ্যম ছাড়া কাউকে টাকা বা ব্যক্তিগত তথ্য দেবেন না। "
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "details",
+       "children": [
+        {
+         "tag": "summary",
+         "children": [
+          "PDF ফাইল খুলছে না"
+         ]
+        },
+        {
+         "tag": "ol",
+         "children": [
+          {
+           "tag": "li",
+           "children": [
+            "ইন্টারনেট সংযোগ দেখুন।"
+           ]
+          },
+          {
+           "tag": "li",
+           "children": [
+            "ফাইলটি আবার ডাউনলোড করুন।"
+           ]
+          },
+          {
+           "tag": "li",
+           "children": [
+            "হালনাগাদ PDF রিডার দিয়ে খুলুন।"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "details",
+       "children": [
+        {
+         "tag": "summary",
+         "children": [
+          "লেখা ছোট দেখাচ্ছে বা পড়তে অসুবিধা হচ্ছে"
+         ]
+        },
+        {
+         "tag": "ol",
+         "children": [
+          {
+           "tag": "li",
+           "children": [
+            "ওপরের অ+ বোতামে লেখা বড় করুন।"
+           ]
+          },
+          {
+           "tag": "li",
+           "children": [
+            "“রং বদল” দিয়ে গাঢ় রং বেছে নিন।"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "details",
+       "children": [
+        {
+         "tag": "summary",
+         "children": [
+          "পাতা ঠিকমতো দেখাচ্ছে না"
+         ]
+        },
+        {
+         "tag": "ol",
+         "children": [
+          {
+           "tag": "li",
+           "children": [
+            "পাতাটি রিফ্রেশ করুন।"
+           ]
+          },
+          {
+           "tag": "li",
+           "children": [
+            "ব্রাউজার হালনাগাদ করুন।"
+           ]
+          },
+          {
+           "tag": "li",
+           "children": [
+            "ব্রাউজারের জুম ১০০% রাখুন।"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "props": {
+      "className": "panel",
+      "id": "feedback"
+     },
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "অভিযোগ / পরামর্শ"
+       ]
+      },
+      {
+       "tag": "p",
+       "children": [
+        {
+         "tag": "b",
+         "children": [
+          "*"
+         ]
+        },
+        " চিহ্নিত ঘরগুলো পূরণ করা আবশ্যক।"
+       ]
+      },
+      {
+       "tag": "form",
+       "props": {
+        "id": "fb",
+        "className": "fb"
+       },
+       "children": [
+        {
+         "tag": "input",
+         "props": {
+          "type": "hidden",
+          "name": "type",
+          "value": "বার্তা"
+         }
+        },
+        {
+         "tag": "label",
+         "props": {
+          "className": ""
+         },
+         "children": [
+          "পূর্ণ নাম *",
+          {
+           "tag": "input",
+           "props": {
+            "name": "name",
+            "required": true,
+            "maxLength": "80",
+            "autoComplete": "name"
+           }
+          }
+         ]
+        },
+        {
+         "tag": "label",
+         "props": {
+          "className": ""
+         },
+         "children": [
+          "মোবাইল নম্বর *",
+          {
+           "tag": "input",
+           "props": {
+            "name": "mobile",
+            "type": "tel",
+            "required": true,
+            "pattern": "01[3-9][0-9]{8}",
+            "title": "১১ সংখ্যার মোবাইল নম্বর ইংরেজি সংখ্যায় লিখুন",
+            "placeholder": "01XXXXXXXXX",
+            "autoComplete": "tel"
+           }
+          }
+         ]
+        },
+        {
+         "tag": "label",
+         "props": {
+          "className": ""
+         },
+         "children": [
+          "ইমেইল",
+          {
+           "tag": "input",
+           "props": {
+            "name": "email",
+            "type": "email",
+            "autoComplete": "email"
+           }
+          }
+         ]
+        },
+        {
+         "tag": "label",
+         "props": {
+          "className": ""
+         },
+         "children": [
+          "আপনার পরিচয় *",
+          {
+           "tag": "select",
+           "props": {
+            "name": "role",
+            "required": true
+           },
+           "children": [
+            {
+             "tag": "option",
+             "props": {
+              "value": ""
+             },
+             "children": [
+              "বেছে নিন"
+             ]
+            },
+            {
+             "tag": "option",
+             "children": [
+              "শিক্ষার্থী"
+             ]
+            },
+            {
+             "tag": "option",
+             "children": [
+              "শিক্ষক"
+             ]
+            },
+            {
+             "tag": "option",
+             "children": [
+              "অভিভাবক"
+             ]
+            },
+            {
+             "tag": "option",
+             "children": [
+              "শিক্ষা প্রতিষ্ঠান"
+             ]
+            },
+            {
+             "tag": "option",
+             "children": [
+              "অন্যান্য"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "label",
+         "props": {
+          "className": ""
+         },
+         "children": [
+          "বিষয়ের বিভাগ *",
+          {
+           "tag": "select",
+           "props": {
+            "name": "category",
+            "required": true
+           },
+           "children": [
+            {
+             "tag": "option",
+             "props": {
+              "value": ""
+             },
+             "children": [
+              "বেছে নিন"
+             ]
+            },
+            {
+             "tag": "option",
+             "children": [
+              "পাঠ্যপুস্তক"
+             ]
+            },
+            {
+             "tag": "option",
+             "children": [
+              "শিক্ষাক্রম ও সিলেবাস"
+             ]
+            },
+            {
+             "tag": "option",
+             "children": [
+              "নোটিশ"
+             ]
+            },
+            {
+             "tag": "option",
+             "children": [
+              "ওয়েবসাইট"
+             ]
+            },
+            {
+             "tag": "option",
+             "children": [
+              "অন্যান্য"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "label",
+         "props": {
+          "className": ""
+         },
+         "children": [
+          "জেলা",
+          {
+           "tag": "input",
+           "props": {
+            "name": "district",
+            "maxLength": "40"
+           }
+          }
+         ]
+        },
+        {
+         "tag": "label",
+         "props": {
+          "className": "full"
+         },
+         "children": [
+          "শিরোনাম *",
+          {
+           "tag": "input",
+           "props": {
+            "name": "subject",
+            "required": true,
+            "maxLength": "120"
+           }
+          }
+         ]
+        },
+        {
+         "tag": "label",
+         "props": {
+          "className": "full"
+         },
+         "children": [
+          "বিস্তারিত *",
+          {
+           "tag": "textarea",
+           "props": {
+            "name": "details",
+            "rows": "5",
+            "required": true,
+            "minLength": "20",
+            "maxLength": "1500",
+            "placeholder": "অন্তত ২০ অক্ষরে লিখুন"
+           }
+          },
+          {
+           "tag": "small",
+           "props": {
+            "id": "count"
+           },
+           "children": [
+            "0 / 1500"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "label",
+         "props": {
+          "className": "full"
+         },
+         "children": [
+          "সংযুক্তি (JPG, PNG বা PDF, সর্বোচ্চ ২ MB)",
+          {
+           "tag": "input",
+           "props": {
+            "name": "file",
+            "type": "file",
+            "accept": ".jpg,.jpeg,.png,.pdf"
+           }
+          }
+         ]
+        },
+        {
+         "tag": "label",
+         "props": {
+          "className": "full check"
+         },
+         "children": [
+          {
+           "tag": "input",
+           "props": {
+            "type": "checkbox",
+            "name": "consent",
+            "required": true
+           }
+          },
+          " আমার দেওয়া তথ্য সঠিক এবং যোগাযোগের জন্য ব্যবহারে সম্মতি দিচ্ছি। *"
+         ]
+        },
+        {
+         "tag": "div",
+         "props": {
+          "className": "full acts"
+         },
+         "children": [
+          {
+           "tag": "button",
+           "props": {
+            "className": "ask-send"
+           },
+           "children": [
+            "জমা দিন"
+           ]
+          },
+          {
+           "tag": "button",
+           "props": {
+            "type": "reset"
+           },
+           "children": [
+            "মুছে ফেলুন"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "dialog",
+     "props": {
+      "id": "done",
+      "aria-labelledby": "dt"
+     },
+     "children": [
+      {
+       "tag": "div",
+       "props": {
+        "className": "tick",
+        "aria-hidden": "true"
+       },
+       "children": [
+        "✓"
+       ]
+      },
+      {
+       "tag": "h2",
+       "props": {
+        "id": "dt"
+       }
+      },
+      {
+       "tag": "p",
+       "props": {
+        "id": "dm"
+       }
+      },
+      {
+       "tag": "button",
+       "props": {
+        "type": "button",
+        "className": "ask-send"
+       },
+       "children": [
+        "ঠিক আছে"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

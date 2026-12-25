@@ -1,0 +1,526 @@
+{
+ "title": "প্রশ্নপত্র ব্যাংক",
+ "intro": "শ্রেণি ও বিষয়ভিত্তিক নমুনা প্রশ্নপত্র।",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap bn-all"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "props": {
+      "className": "panel bn"
+     },
+     "children": [
+      {
+       "tag": "p",
+       "children": [
+        "শ্রেণিভিত্তিক নমুনা প্রশ্নপত্রের তালিকা। এটি প্রদর্শনীর জন্য তৈরি তালিকা; মূল নথি অফিসিয়াল সাইটে পাওয়া যাবে।"
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "source"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "data-ext": "",
+          "href": "https://nctb.gov.bd/"
+         },
+         "children": [
+          "অফিসিয়াল সাইটে মূল নথি দেখুন ↗"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "props": {
+      "className": "panel bn"
+     },
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "শ্রেণিভিত্তিক নমুনা প্রশ্নপত্র"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "table-wrap"
+       },
+       "children": [
+        {
+         "tag": "table",
+         "props": {
+          "className": "charter-table"
+         },
+         "children": [
+          {
+           "tag": "thead",
+           "children": [
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "th",
+               "children": [
+                "ক্র"
+               ]
+              },
+              {
+               "tag": "th",
+               "children": [
+                "শ্রেণি"
+               ]
+              },
+              {
+               "tag": "th",
+               "children": [
+                "বিষয়"
+               ]
+              },
+              {
+               "tag": "th",
+               "children": [
+                "ডাউনলোড"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "tbody",
+           "children": [
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "১"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "প্রাক-প্রাথমিক"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "বাংলা ও গণিত"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://nctb.gov.bd/"
+                 },
+                 "children": [
+                  "ডাউনলোড"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "২"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "প্রথম শ্রেণি"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "বাংলা"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://nctb.gov.bd/"
+                 },
+                 "children": [
+                  "ডাউনলোড"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৩"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "দ্বিতীয় শ্রেণি"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "ইংরেজি"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://nctb.gov.bd/"
+                 },
+                 "children": [
+                  "ডাউনলোড"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৪"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "তৃতীয় শ্রেণি"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "গণিত"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://nctb.gov.bd/"
+                 },
+                 "children": [
+                  "ডাউনলোড"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৫"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "পঞ্চম শ্রেণি"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "বিজ্ঞান"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://nctb.gov.bd/"
+                 },
+                 "children": [
+                  "ডাউনলোড"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৬"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "ষষ্ঠ শ্রেণি"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "ইংরেজি"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://nctb.gov.bd/"
+                 },
+                 "children": [
+                  "ডাউনলোড"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৭"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "নবম-দশম শ্রেণি"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "গণিত"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://nctb.gov.bd/"
+                 },
+                 "children": [
+                  "ডাউনলোড"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "৮"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "একাদশ-দ্বাদশ শ্রেণি"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "বাংলা"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "dl"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://nctb.gov.bd/"
+                 },
+                 "children": [
+                  "ডাউনলোড"
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "সহায়ক পাতা"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "grid"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/primary-assessment"
+         },
+         "children": [
+          "মূল্যায়ন নির্দেশিকা ২০২৬"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/ebtedayi-assessment"
+         },
+         "children": [
+          "ইবতেদায়ি মূল্যায়ন নির্দেশিকা ২০২৬"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/syllabus"
+         },
+         "children": [
+          "পুনর্বিন্যাসকৃত পাঠ্যসূচি"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/teacher-guide"
+         },
+         "children": [
+          "শিক্ষক সহায়িকা"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

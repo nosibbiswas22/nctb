@@ -1,0 +1,61 @@
+{
+ "title": "একাদশ-দ্বাদশ শ্রেণির পাঠ্যপুস্তক ২০২৫-২৬",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap bn-all"
+   },
+   "children": [
+    {
+     "tag": "div",
+     "props": {
+      "className": "obar"
+     },
+     "children": [
+      {
+       "tag": "input",
+       "props": {
+        "id": "bq",
+        "type": "search",
+        "placeholder": "বইয়ের নাম লিখুন",
+        "aria-label": "বই খুঁজুন"
+       }
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "div",
+       "props": {
+        "className": "bgrid",
+        "data-books": "hsc"
+       }
+      }
+     ]
+    },
+    {
+     "tag": "p",
+     "props": {
+      "className": "source"
+     },
+     "children": [
+      {
+       "tag": "a",
+       "props": {
+        "data-ext": "",
+        "href": "https://nctb.gov.bd/pages/static-pages/6922e145933eb65569e2b37b"
+       },
+       "children": [
+        "অফিসিয়াল সাইটের মূল তালিকা ↗"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

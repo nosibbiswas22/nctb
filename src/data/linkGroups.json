@@ -1,0 +1,107 @@
+[
+ {
+  "title": "পাঠ্যপুস্তক ও শিক্ষাক্রম",
+  "links": [
+   {
+    "title": "২০২৬ শিক্ষাবর্ষের পাঠ্যপুস্তক",
+    "url": "/books",
+    "keywords": "বই book download ডাউনলোড pdf"
+   },
+   {
+    "title": "২০২৫ শিক্ষাবর্ষের পাঠ্যপুস্তক",
+    "url": "/books-2025",
+    "keywords": "বই পুরনো"
+   },
+   {
+    "title": "শিক্ষক সহায়িকা ২০২৬",
+    "url": "/teacher-guide",
+    "keywords": "teacher guide গাইড"
+   },
+   {
+    "title": "পুনর্বিন্যাসকৃত পাঠ্যসূচি",
+    "url": "/syllabus",
+    "keywords": "সিলেবাস syllabus ssc hsc মান বন্টন"
+   },
+   {
+    "title": "ইবতেদায়ি মূল্যায়ন নির্দেশিকা ২০২৬",
+    "url": "/ebtedayi-assessment",
+    "keywords": "মাদ্রাসা"
+   }
+  ]
+ },
+ {
+  "title": "নোটিশ ও আবেদন",
+  "links": [
+   {
+    "title": "সকল নোটিশ",
+    "url": "/notices",
+    "keywords": "notice"
+   },
+   {
+    "title": "টেন্ডার",
+    "url": "/tenders",
+    "keywords": "tender দরপত্র"
+   },
+   {
+    "title": "চাকুরি বিজ্ঞপ্তি",
+    "url": "/jobs",
+    "keywords": "চাকরি job নিয়োগ"
+   },
+   {
+    "title": "অফিস আদেশ",
+    "url": "/office-orders",
+    "keywords": "noc ছুটি প্রশিক্ষণ"
+   },
+   {
+    "title": "পাঠ্যপুস্তকের চাহিদা ও বিতরণ",
+    "url": "https://nctb.ihealthscreen.org/",
+    "keywords": "চাহিদা বিতরণ"
+   }
+  ]
+ },
+ {
+  "title": "এনসিটিবি সম্পর্কে",
+  "links": [
+   {
+    "title": "ইতিহাস",
+    "url": "/history",
+    "keywords": "about"
+   },
+   {
+    "title": "কর্মকর্তাবৃন্দ",
+    "url": "/officers",
+    "keywords": "officer যোগাযোগ চেয়ারম্যান"
+   },
+   {
+    "title": "সিটিজেন চার্টার",
+    "url": "/citizen-charter",
+    "keywords": "citizen সেবা"
+   },
+   {
+    "title": "আইন ও বিধি",
+    "url": "/laws",
+    "keywords": "law নীতিমালা"
+   },
+   {
+    "title": "বার্ষিক প্রতিবেদন",
+    "url": "/annual-reports",
+    "keywords": "report বাজেট"
+   },
+   {
+    "title": "ওয়েব মেইল",
+    "url": "https://mail.nctb.gov.bd",
+    "keywords": "web mail ইমেইল মেইল অফিস"
+   },
+   {
+    "title": "প্রশ্নপত্র ব্যাংক",
+    "url": "/question-bank",
+    "keywords": "question bank প্রশ্ন প্রশ্নপত্র নমুনা"
+   },
+   {
+    "title": "সকল ফরম",
+    "url": "/forms",
+    "keywords": "form ফরম আবেদন ডাউনলোড"
+   }
+  ]
+ }
+]

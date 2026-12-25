@@ -1,0 +1,64 @@
+{
+ "title": "ভিশন ও মিশন",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "props": {
+      "className": "panel bn"
+     },
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "ভিশন"
+       ]
+      },
+      {
+       "tag": "p",
+       "children": [
+        "মানসম্মত শিক্ষাক্রম ও পাঠ্যপুস্তক।"
+       ]
+      },
+      {
+       "tag": "h2",
+       "children": [
+        "মিশন"
+       ]
+      },
+      {
+       "tag": "p",
+       "children": [
+        "মানসম্মত শিক্ষাক্রম ও পাঠ্যপুস্তকের মাধ্যমে সৃজনশীল, দক্ষ ও নৈতিক নাগরিক হিসেবে শিক্ষার্থী গড়ে তোলা।"
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "source"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "data-ext": "",
+          "href": "/vision"
+         },
+         "children": [
+          "অফিসিয়াল সাইটে মূল নথি দেখুন ↗"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "title": "আইন ও বিধি",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "props": {
+      "className": "panel bn"
+     },
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "আইনের তালিকা"
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "laws-meta"
+       },
+       "children": [
+        "মোট ২টি এন্ট্রি • দেখছেন ১ থেকে ২ পর্যন্ত"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "table-wrap"
+       },
+       "children": [
+        {
+         "tag": "table",
+         "props": {
+          "className": "laws-table"
+         },
+         "children": [
+          {
+           "tag": "thead",
+           "children": [
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "th",
+               "children": [
+                "নং"
+               ]
+              },
+              {
+               "tag": "th",
+               "children": [
+                "শিরোনাম"
+               ]
+              },
+              {
+               "tag": "th",
+               "children": [
+                "আইনের নং"
+               ]
+              },
+              {
+               "tag": "th",
+               "children": [
+                "গেজেট নং"
+               ]
+              },
+              {
+               "tag": "th",
+               "children": [
+                "প্রকাশের তারিখ"
+               ]
+              },
+              {
+               "tag": "th",
+               "children": [
+                "কার্যকলাপ"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "tbody",
+           "children": [
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "১"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড আইন, ২০১৮"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "২০১৮ সনের ৬২ নং"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "১৫০০৭"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "date"
+               },
+               "children": [
+                "১৪-১১-২০১৮"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "act"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nctb/2024/12/68d738d46cba44fda0d4ca473f58c803.pdf"
+                 },
+                 "children": [
+                  "দেখুন ↗"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "tag": "tr",
+             "children": [
+              {
+               "tag": "td",
+               "props": {
+                "className": "num"
+               },
+               "children": [
+                "২"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "এনসিটিবি অধ্যাদেশ ১৯৮৩"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "—"
+               ]
+              },
+              {
+               "tag": "td",
+               "children": [
+                "—"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "date"
+               },
+               "children": [
+                "১৪-১২-২০১৭"
+               ]
+              },
+              {
+               "tag": "td",
+               "props": {
+                "className": "act"
+               },
+               "children": [
+                {
+                 "tag": "a",
+                 "props": {
+                  "data-ext": "",
+                  "href": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nctb/2024/12/96f7912b17b94afebfe515904eb9d355.pdf"
+                 },
+                 "children": [
+                  "দেখুন ↗"
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "p",
+       "props": {
+        "className": "source"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "data-ext": "",
+          "href": "/laws"
+         },
+         "children": [
+          "অফিসিয়াল সাইটে মূল নথি দেখুন ↗"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

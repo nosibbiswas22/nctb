@@ -1,0 +1,608 @@
+{
+ "title": "জরুরি যোগাযোগ",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "p",
+       "children": [
+        "নম্বরে চাপ দিলে কল করা যাবে।"
+       ]
+      },
+      {
+       "tag": "ul",
+       "props": {
+        "className": "numbers"
+       },
+       "children": [
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:333"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "সরকারি তথ্য ও সেবা"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "৩৩৩"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:999"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "জরুরি সেবা"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "৯৯৯"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:102"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "ফায়ার সার্ভিস হটলাইন"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১০২"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:16107"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "বিআরটিএ সার্ভিস পোর্টাল (বিএসপি)"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১৬১০৭"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:103"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "সুপ্রীম কোর্ট হেল্পলাইন"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১০৩"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:109"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "নারী ও শিশু নির্যাতন প্রতিরোধ"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১০৯"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:106"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "দুদক"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১০৬"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:1090"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "দুর্যোগের আগাম বার্তা"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১০৯০"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:16122"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "স্মার্ট ভূমি সেবা"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১৬১২২"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:1098"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "শিশু সহায়তা লাইন"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১০৯৮"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:16109"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "বাংলাদেশ কর্মচারী কল্যাণ বোর্ড হটলাইন"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১৬১০৯"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:01908888888"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "মাদকদ্রব্য নিয়ন্ত্রণ হটলাইন"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "০১৯০৮৮৮৮৮৮৮"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:16113"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "জরুরী অভ্যন্তরীণ নৌ-পরিবহন হটলাইন"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১৬১১৩"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:16445"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "পাসপোর্ট বাতায়ন হটলাইন"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১৬৪৪৫"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:16171"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "বাংলাদেশ মুক্তিযোদ্ধা কল্যাণ ট্রাস্ট"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১৬১৭১"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:16135"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "প্রবাসী কল সেন্টার"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১৬১৩৫"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:16575"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "ই-জিপি ইমার্জেন্সি হটলাইন"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১৬৫৭৫"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:100"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "বাংলাদেশ টেলিযোগাযোগ সেবা সংক্রান্ত হটলাইন"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১০০"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:16999"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "বিদ্যুৎ বিভাগ সেবা সংক্রান্ত হটলাইন"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১৬৯৯৯"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:16699"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "লিগ্যাল এইড হেল্পলাইন"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১৬৬৯৯"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:16357"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "শ্রমিক হেল্পলাইন"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১৬৩৫৭"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:16131"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "সর্বজনীন পেনশন স্কিম হটলাইন"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১৬১৩১"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "li",
+         "children": [
+          {
+           "tag": "a",
+           "props": {
+            "href": "tel:16111"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "children": [
+              "বাংলাদেশ কোস্ট গার্ড হটলাইন"
+             ]
+            },
+            {
+             "tag": "strong",
+             "children": [
+              "১৬১১১"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

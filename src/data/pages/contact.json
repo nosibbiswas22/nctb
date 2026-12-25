@@ -1,0 +1,218 @@
+{
+ "title": "যোগাযোগ ও সহায়তা",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap"
+   },
+   "children": [
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "কার সাথে যোগাযোগ করবেন"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "grid"
+       },
+       "children": [
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/officers"
+         },
+         "children": [
+          "কর্মকর্তাবৃন্দের তালিকা"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "https://mail.nctb.gov.bd"
+         },
+         "children": [
+          "ওয়েব মেইল"
+         ]
+        },
+        {
+         "tag": "a",
+         "props": {
+          "className": "link",
+          "href": "/helpdesk"
+         },
+         "children": [
+          "হেল্পডেস্ক"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "সাধারণ প্রশ্ন"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "faq"
+       },
+       "children": [
+        {
+         "tag": "details",
+         "children": [
+          {
+           "tag": "summary",
+           "children": [
+            "বই কোথায় পাব?"
+           ]
+          },
+          {
+           "tag": "p",
+           "children": [
+            "পাঠ্যপুস্তক পাতায় শ্রেণি বা শিক্ষাবর্ষ বেছে নিন।"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "details",
+         "children": [
+          {
+           "tag": "summary",
+           "children": [
+            "বই কি বিনামূল্যে ডাউনলোড করা যায়?"
+           ]
+          },
+          {
+           "tag": "p",
+           "children": [
+            "হ্যাঁ, অফিসিয়াল পাতার বইয়ের ফাইল বিনামূল্যে নামানো যায়।"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "details",
+         "children": [
+          {
+           "tag": "summary",
+           "children": [
+            "শিক্ষক সহায়িকা কোথায়?"
+           ]
+          },
+          {
+           "tag": "p",
+           "children": [
+            "শিক্ষাক্রম পাতার সহায়িকা অংশে।"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "details",
+         "children": [
+          {
+           "tag": "summary",
+           "children": [
+            "সিলেবাস কোথায় দেখব?"
+           ]
+          },
+          {
+           "tag": "p",
+           "children": [
+            "শিক্ষাক্রম পাতার পুনর্বিন্যাসকৃত পাঠ্যসূচি থেকে।"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "details",
+         "children": [
+          {
+           "tag": "summary",
+           "children": [
+            "পুরনো নোটিশ কোথায়?"
+           ]
+          },
+          {
+           "tag": "p",
+           "children": [
+            "নোটিশ পাতায়, অথবা অফিসিয়াল সাইটের আর্কাইভে।"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "details",
+         "children": [
+          {
+           "tag": "summary",
+           "children": [
+            "চাকরি ও টেন্ডার বিজ্ঞপ্তি কোথায়?"
+           ]
+          },
+          {
+           "tag": "p",
+           "children": [
+            "নোটিশ পাতার নিচের অংশে।"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "details",
+         "children": [
+          {
+           "tag": "summary",
+           "children": [
+            "ভাষা ও লেখার আকার বদলাব কীভাবে?"
+           ]
+          },
+          {
+           "tag": "p",
+           "children": [
+            "পাতার ওপরের English, অ+ ও অ− বোতাম ব্যবহার করুন।"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "details",
+         "children": [
+          {
+           "tag": "summary",
+           "children": [
+            "মিনা কী করতে পারে?"
+           ]
+          },
+          {
+           "tag": "p",
+           "children": [
+            " প্রয়োজনীয় পাতার লিংক দেখাতে পারে। এটি স্বয়ংক্রিয় সহায়ক, কোনো কর্মকর্তা নয়। "
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

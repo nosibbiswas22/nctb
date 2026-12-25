@@ -1,0 +1,85 @@
+{
+ "title": "প্রাক-প্রাথমিক পাঠ্যপুস্তক ২০২৬",
+ "intro": "",
+ "content": [
+  {
+   "tag": "div",
+   "props": {
+    "className": "wrap bn-all"
+   },
+   "children": [
+    {
+     "tag": "div",
+     "props": {
+      "className": "obar"
+     },
+     "children": [
+      {
+       "tag": "input",
+       "props": {
+        "id": "bq",
+        "type": "search",
+        "placeholder": "বইয়ের নাম লিখুন",
+        "aria-label": "বই খুঁজুন"
+       }
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "৪+ বয়সি শিশু"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "bgrid",
+        "data-books": "pre4"
+       }
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "children": [
+      {
+       "tag": "h2",
+       "children": [
+        "৫+ বয়সি শিশু"
+       ]
+      },
+      {
+       "tag": "div",
+       "props": {
+        "className": "bgrid",
+        "data-books": "pre5"
+       }
+      }
+     ]
+    },
+    {
+     "tag": "p",
+     "props": {
+      "className": "source"
+     },
+     "children": [
+      {
+       "tag": "a",
+       "props": {
+        "data-ext": "",
+        "href": "https://nctb.gov.bd/pages/static-pages/695b9a96c4774958d7b70809"
+       },
+       "children": [
+        "অফিসিয়াল সাইটের মূল তালিকা ↗"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
