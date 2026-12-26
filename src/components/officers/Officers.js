@@ -13,7 +13,7 @@ function OfficerCard({ o }) {
   return (
     <article className="ocard">
       <span className="oava"><User />{o.photo && <img src={o.photo} alt="" loading="lazy" onError={(e) => (e.target.style.display = 'none')} />}</span>
-      <div><h3>{o.name}</h3><p>{o.title}</p>{o.intercom && <small>{t('textSmaller4')}: {bn(o.intercom)}</small>}</div>
+      <div><h3>{o.name}</h3><p>{o.title}</p>{(o.room || o.intercom) && <small>{[o.room && `${t('room')}: ${bn(o.room)}`, o.intercom && `${t('textSmaller4')}: ${bn(o.intercom)}`].filter(Boolean).join(' · ')}</small>}</div>
       <div className="oacts">
         {o.mobile && <a href={`tel:${o.mobile}`}><Phone />{bn(o.mobile)}</a>}
         {o.email && <a href={`mailto:${o.email}@nctb.gov.bd`}><Mail />{t('textSmaller5')}</a>}

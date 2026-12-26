@@ -243,5 +243,13 @@
   "কর্মকর্তা ও কর্মচারী": "Officers and staff",
   "শিক্ষা প্রতিষ্ঠান": "Educational institutions",
   "ঠিকাদার": "Contractors",
-  "সকল ব্যবহারকারী": "All users"
+  "সকল ব্যবহারকারী": "All users",
+  "পাঠ্যপুস্তকের চাহিদা ও বিতরণ সিস্টেম": "Textbook demand and distribution system",
+  "পাঠ্যপুস্তকের চাহিদা, বিতরণ ও মুদ্রণ ব্যবস্থাপনার অনলাইন সিস্টেম।": "Online system for textbook demand, distribution and printing management.",
+  "সিস্টেমে প্রবেশ করতে নিজের রোল নির্বাচন করুন। প্রতিটি রোলের জন্য আলাদা লগইন পাতা রয়েছে।": "Choose your role to sign in to the system. Each role has its own login page.",
+  "রোল অনুযায়ী লগইন": "Sign in by role",
+  "এনসিটিবি এডমিন": "NCTB admin",
+  "শিক্ষা অফিসার": "Education officer",
+  "ইনস্টিটিউট এডমিন": "Institute admin",
+  "মুদ্রণকারী প্রতিষ্ঠান": "Printing press"
 }

@@ -12,7 +12,9 @@ import { ClassShelf, useBookText } from '@/components/books/Books';
 import Content from '@/components/content/Content';
 import Notices from '@/components/notices/Notices';
 
-const SERVICES = ["/books", "/teacher-guide", "/syllabus", "/question-bank",  "/officers", "/tenders", "/jobs", "/forms", "https://mail.nctb.gov.bd", "https://nctb.ihealthscreen.org/"];
+const SERVICES = ["/books", "/teacher-guide", "/syllabus", "/question-bank", "/officers", "/tenders", "/jobs", "/forms", "https://mail.nctb.gov.bd"];
+// Only linked from the About page, so it is not part of the link groups
+const SYSTEM = { title: 'পাঠ্যপুস্তকের চাহিদা ও বিতরণ সিস্টেম', url: '/about' };
 
 function Search() {
   const all = useSiteData().links;
@@ -83,7 +85,7 @@ export default function Home() {
         <Content nodes={memorial} />
         <ClassPicker />
         <section className="panel"><h2>{t('latestNotices')}</h2><Notices limit={2} /><p><A className="link" href="/notices">{t('allNotices')}</A></p></section>
-        <section><h2>{t('essentialServices')}</h2><LinkGrid links={SERVICES.map((url) => all.find((link) => link.url === url)).filter(Boolean)} /></section>
+        <section><h2>{t('essentialServices')}</h2><LinkGrid links={[...SERVICES.map((url) => all.find((link) => link.url === url)).filter(Boolean), SYSTEM]} /></section>
       </div>
     </main>
   );

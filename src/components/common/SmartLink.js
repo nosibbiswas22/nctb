@@ -2,10 +2,10 @@
 import useContentText from '@/i18n/useContentText';
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
-import { Bell, BookOpen, Briefcase, ClipboardList, FileText, Gavel, Mail, Scale, Users } from 'lucide-react';
+import { Bell, BookOpen, Briefcase, ClipboardList, FileText, Gavel, GraduationCap, Mail, Printer, School, Scale, ShieldCheck, UserCog, Users } from 'lucide-react';
 import { usePrefs } from '@/components/common/Providers';
 
-const icons = [[/নোটিশ/, Bell], [/টেন্ডার/, Gavel], [/চাকুরি/, Briefcase], [/মেইল/, Mail], [/কর্মকর্তা/, Users], [/আইন/, Scale], [/পাঠ্যসূচি|মূল্যায়ন|শিক্ষাক্রম/, ClipboardList], [/পুস্তক|শিক্ষাবর্ষ/, BookOpen]];
+const icons = [[/মুদ্রণকারী|প্রেস|প্রিন্ট/, Printer], [/ইনস্টিটিউট/, School], [/শিক্ষা অফিসার/, GraduationCap], [/অফিসার/, UserCog], [/এডমিন/, ShieldCheck], [/নোটিশ/, Bell], [/টেন্ডার/, Gavel], [/চাকুরি/, Briefcase], [/মেইল/, Mail], [/কর্মকর্তা/, Users], [/আইন/, Scale], [/পাঠ্যসূচি|মূল্যায়ন|শিক্ষাক্রম/, ClipboardList], [/পুস্তক|শিক্ষাবর্ষ/, BookOpen]];
 
 export function A({ href = '#', children, ...rest }) {
   return href.startsWith('/') && !href.startsWith('/docs')

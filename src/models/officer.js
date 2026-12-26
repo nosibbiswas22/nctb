@@ -7,7 +7,8 @@
  * @property {string} wing Department
  * @property {string} mobile Phone
  * @property {string} intercom Extension
+ * @property {string} room Room number
  * @property {string} email Part before @nctb.gov.bd
  * @property {string} photo Image URL
  */
-export const createOfficer = (data) => ({ mobile: '', intercom: '', email: '', photo: '', ...data });
+export const createOfficer = (data) => ({ mobile: '', intercom: '', room: '', email: '', photo: '', ...data });

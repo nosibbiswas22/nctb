@@ -26,6 +26,11 @@
     "title": "ইবতেদায়ি মূল্যায়ন নির্দেশিকা ২০২৬",
     "url": "/ebtedayi-assessment",
     "keywords": "মাদ্রাসা"
+   },
+   {
+    "title": "প্রশ্নপত্র ব্যাংক",
+    "url": "/question-bank",
+    "keywords": "question bank প্রশ্ন প্রশ্নপত্র নমুনা"
    }
   ]
  },
@@ -51,11 +56,6 @@
     "title": "অফিস আদেশ",
     "url": "/office-orders",
     "keywords": "noc ছুটি প্রশিক্ষণ"
-   },
-   {
-    "title": "পাঠ্যপুস্তকের চাহিদা ও বিতরণ",
-    "url": "https://nctb.ihealthscreen.org/",
-    "keywords": "চাহিদা বিতরণ"
    }
   ]
  },
@@ -93,14 +93,34 @@
     "keywords": "web mail ইমেইল মেইল অফিস"
    },
    {
-    "title": "প্রশ্নপত্র ব্যাংক",
-    "url": "/question-bank",
-    "keywords": "question bank প্রশ্ন প্রশ্নপত্র নমুনা"
-   },
-   {
     "title": "সকল ফরম",
     "url": "/forms",
     "keywords": "form ফরম আবেদন ডাউনলোড"
+   }
+  ]
+ },
+ {
+  "title": "পাঠ্যপুস্তকের চাহিদা ও বিতরণ সিস্টেম",
+  "links": [
+   {
+    "title": "এনসিটিবি এডমিন",
+    "url": "https://nctb.ihealthscreen.org/login",
+    "keywords": "nctb admin এডমিন লগইন login"
+   },
+   {
+    "title": "শিক্ষা অফিসার",
+    "url": "https://nctb.ihealthscreen.org/login",
+    "keywords": "education officer শিক্ষা অফিসার লগইন login"
+   },
+   {
+    "title": "ইনস্টিটিউট এডমিন",
+    "url": "https://nctb.ihealthscreen.org/institute/login",
+    "keywords": "institute admin ইনস্টিটিউট লগইন login"
+   },
+   {
+    "title": "মুদ্রণকারী প্রতিষ্ঠান",
+    "url": "https://nctb.ihealthscreen.org/press/login",
+    "keywords": "press printer মুদ্রণ প্রেস লগইন login"
    }
   ]
  }

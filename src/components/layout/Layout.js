@@ -24,7 +24,7 @@ const nav = [
   ['about', '/about', Landmark],
   ['contact', '/contact', Phone],
 ];
-const logo = "https://nctb.gov.bd/site-assets/images/logo.png";
+const logo = "/images/logo-gov.png";
 
 export function Header() {
   const tn = useTranslations('nav');
@@ -149,12 +149,12 @@ export function Footer() {
         style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 16, paddingTop: 20 }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-          <img src="https://nctb.ihealthscreen.org/assets/img/logo-nctb.png" alt="" width={56} height={56} style={{ objectFit: 'contain' }} />
+          <img src="/images/logo-nctb.png" alt="" width={56} height={56} style={{ objectFit: 'contain' }} />
           <strong>{name}</strong>
         </div>
         <div className="tech" style={{ margin: 0 }}>
           <strong>{t('technicalSupport')}</strong>
-          <img src="https://nctb.gov.bd/site-assets/images/technical-support.svg" alt="" />
+          <img src="/images/technical-support.svg" alt="" />
         </div>
       </div>
       <div className="wrap copy">
